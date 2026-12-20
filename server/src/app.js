@@ -10,5 +10,10 @@ app.use(express.json());
 app.get('/api/health', (req, res) => {
   res.json({ success: true, data: { status: 'ok' } });
 });
+const errorHandler = require('./middleware/errorHandler');
+
+// ... existing code ...
+
+app.use(errorHandler);
 
 module.exports = app;
