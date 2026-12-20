@@ -5,6 +5,7 @@ require('dotenv').config();
 const errorHandler = require('./middleware/errorHandler');
 const eventsRoutes = require('./routes/events.routes');
 const authRoutes = require('./routes/auth.routes');
+const studentsRoutes = require('./routes/students.routes');
 
 const app = express();
 
@@ -17,6 +18,7 @@ app.get('/api/health', (req, res) => {
 
 app.use('/api/events', eventsRoutes);
 app.use('/api/auth', authRoutes);
+app.use('/api/students', studentsRoutes);
 
 app.use(errorHandler);
 
