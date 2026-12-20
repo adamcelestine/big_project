@@ -13,6 +13,12 @@ app.get('/api/health', (req, res) => {
 const errorHandler = require('./middleware/errorHandler');
 
 // ... existing code ...
+const eventsRoutes = require('./routes/events.routes');
+
+// ... after app.get('/api/health', ...)
+
+app.use('/api/events', eventsRoutes);
+
 
 app.use(errorHandler);
 
