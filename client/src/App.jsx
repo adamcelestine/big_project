@@ -7,8 +7,10 @@ import Register from './pages/Register';
 import EventsList from './pages/EventsList';
 import MyEnrollments from './pages/MyEnrollments';
 import Profile from './pages/Profile';
-import Dashboard from './pages/admin/Dashboard';
 import EventDetails from './pages/EventDetails';
+import Dashboard from './pages/admin/Dashboard';
+
+
 
 function App() {
   return (
@@ -23,6 +25,7 @@ function App() {
           <Route path="/my-enrollments" element={<ProtectedRoute><MyEnrollments /></ProtectedRoute>} />
           <Route path="/profile" element={<ProtectedRoute><Profile /></ProtectedRoute>} />
           <Route path="/admin" element={<AdminRoute><Dashboard /></AdminRoute>} />
+          <Route path="/events/:id" element={<ProtectedRoute><EventDetails /></ProtectedRoute>} />
         </Routes>
       </BrowserRouter>
     </AuthProvider>
