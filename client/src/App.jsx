@@ -8,6 +8,7 @@ import EventsList from './pages/EventsList';
 import MyEnrollments from './pages/MyEnrollments';
 import Profile from './pages/Profile';
 import Dashboard from './pages/admin/Dashboard';
+import EventDetails from './pages/EventDetails';
 
 function App() {
   return (
