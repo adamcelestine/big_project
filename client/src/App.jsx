@@ -9,6 +9,9 @@ import MyEnrollments from './pages/MyEnrollments';
 import Profile from './pages/Profile';
 import EventDetails from './pages/EventDetails';
 import Dashboard from './pages/admin/Dashboard';
+import ManageEvents from './pages/admin/ManageEvents';
+import NewEvent from './pages/admin/NewEvent';
+import EditEvent from './pages/admin/EditEvent';
 
 
 
@@ -25,6 +28,9 @@ function App() {
           <Route path="/my-enrollments" element={<ProtectedRoute><MyEnrollments /></ProtectedRoute>} />
           <Route path="/profile" element={<ProtectedRoute><Profile /></ProtectedRoute>} />
           <Route path="/admin" element={<AdminRoute><Dashboard /></AdminRoute>} />
+          <Route path="/admin/events" element={<AdminRoute><ManageEvents /></AdminRoute>} />
+          <Route path="/admin/events/new" element={<AdminRoute><NewEvent /></AdminRoute>} />
+          <Route path="/admin/events/:id/edit" element={<AdminRoute><EditEvent /></AdminRoute>} />
           <Route path="/events/:id" element={<ProtectedRoute><EventDetails /></ProtectedRoute>} />
         </Routes>
       </BrowserRouter>

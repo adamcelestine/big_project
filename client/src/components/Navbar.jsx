@@ -9,7 +9,7 @@ function Navbar() {
     <nav style={{ display: 'flex', gap: 16, padding: 12, borderBottom: '1px solid #ccc' }}>
       <Link to="/events">Events</Link>
       {user.role === 'student' && <Link to="/my-enrollments">My Enrollments</Link>}
-      {user.role === 'admin' && <Link to="/admin">Admin</Link>}
+      {user.role === 'admin' && <Link to="/admin/events">Manage Events</Link>}
       <Link to="/profile">Profile</Link>
       <span style={{ marginLeft: 'auto' }}>{user.email} ({user.role})</span>
       <button onClick={logout}>Log out</button>
