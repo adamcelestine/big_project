@@ -1,0 +1,1 @@
+export default function MyEnrollments() { return <div>My Enrollments</div>; }
